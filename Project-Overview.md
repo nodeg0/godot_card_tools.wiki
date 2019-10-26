@@ -4,8 +4,10 @@ Note, the entire main scene is created for demo purposes.  It may be safely remo
 
 **Nodes:**
 
-Library.tscn: 
-Deck.tscn:
+Library.tscn: Single node. houses Library.gd. Used for making libraries of cards based provided path and variable (currently "rarity", but can be changed)
+
+Deck.tscn: Single node. Houses Deck.gd. Used for generating default deck, saving and loading deck. Contains one exported variable (bool) Deck_on_screen, which determines if there is a requirement for cards to spawn from a deck location or just have them appear in the hand.
+
 Table.tscn:
 Card.tscn:
 
