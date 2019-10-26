@@ -14,7 +14,10 @@ Card.tscn:
 **Resources:**
 Note on creating
 Note on Cards folder
-Cardtypes.gd:
+Cardtypes.gd: This is the base custom resource for creating cards.  extends Resource, class_name Cardtypes.
+Variables:
+export var (String) card_name: Used for defining a card name on generated resource.
+All other variables are for example purposes and should be edited to provide whatever information you need in a card. The variable rarity is currently used for sorting cards in the Library scene/script. 
 
 **Scripts:**
 Card.gd
